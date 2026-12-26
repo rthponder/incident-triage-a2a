@@ -13,7 +13,7 @@ When a single AI model is asked to read logs, search through source code, check 
 
 This project addresses those issues by splitting the work across three small, separate services that communicate over standard protocols and follow strict safety limits.
 
-## How the System Works (In Plain English)
+## How the System Works
 
 Instead of one large assistant doing everything, the work is divided into three focused roles. Each role runs as its own independent local web service:
 
