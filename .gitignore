@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+traces/
+benchmarks/traces/
+benchmarks/repos/
+benchmarks/manifest.json
+.adk/
